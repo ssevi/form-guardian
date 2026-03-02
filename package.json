@@ -1,0 +1,20 @@
+{
+  "name": "@aryams/form-guardian",
+  "version": "1.0.0",
+  "main": "./dist/form-guardian.umd.js",
+  "module": "./dist/form-guardian.es.js",
+  "exports": {
+    ".": {
+      "import": "./dist/form-guardian.es.js",
+      "require": "./dist/form-guardian.umd.js"
+    }
+  },
+  "files": ["dist", "README.md"],
+  "scripts": {
+    "build": "vite build",
+    "prepublishOnly": "npm run build"
+  },
+  "license": "MIT",
+  "author": "Arya M S <ssevikamanas@gmail.com>",
+  "devDependencies": { "vite": "^5.0.0" }
+}
